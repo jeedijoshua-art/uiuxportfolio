@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detailed projects by Jeedi Joshua Chris Vimal (URK25CS1140): Assessly, JeediWebDev (INDEX1140), Zion Prayer Tower Anantapur, IncuXai Academy & HireFlow, and ClassTrack.">
+  <title>Projects | Jeedi Joshua Chris Vimal</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "dark");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">JJ</span>
+        <div class="brand-meta">
+          <span>Jeedi Joshua Chris Vimal</span>
+          <small>Reg No: URK25CS1140</small>
+        </div>
+      </a>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary Navigation">
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          Menu
+        </button>
+
+        <ul id="primary-nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">☀ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="projects-intro" class="section">
+      <h1>My Projects &amp; UI/UX Work</h1>
+      <p>
+        Below are five of my <mark>real GitHub repositories, live web deployments, internship redesigns, and academic mini-projects</mark>. Use the buttons below to filter by category.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (5)</button>
+        <button type="button" class="filter-btn" data-filter="edtech" aria-pressed="false">EdTech &amp; Academic</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Portfolio</button>
+        <button type="button" class="filter-btn" data-filter="community" aria-pressed="false">Community &amp; Internship</button>
+      </div>
+      <p id="filter-status" role="status" aria-live="polite"><small>Showing 5 projects (all).</small></p>
+
+      <div id="case-studies-grid" class="flex-row">
+        <!-- Project 1: Assessly Online Quiz & Student Assessment Platform -->
+        <div class="flex-item case-study-card" data-category="edtech">
+          <img
+            src="project-assessly.svg"
+            alt="Assessly online quiz interface showing Question 4 of 10, 14:25 timer, and multiple-choice options"
+            width="600"
+            height="360"
+          >
+          <h5>EdTech / Online Quiz &amp; Assessment Platform</h5>
+          <h2>1. Assessly</h2>
+          <p><b>Problem &amp; Goal:</b> Build an interactive online quiz and student assessment platform with timed quizzes, smooth MCQ navigation, and instant score calculation.</p>
+          <p><b>UI/UX Approach:</b> Designed a clean, distraction-free quiz interface with a live countdown timer, clear progress indicator, and highlighted answer selection.</p>
+          <ul>
+            <li>Timed online quizzes with question-by-question progress tracking</li>
+            <li>Multiple-choice (MCQ) navigation with Previous / Next controls</li>
+            <li>Instant score calculation and structured result summaries</li>
+          </ul>
+          <p>
+            <strong>Links:</strong>
+            <a href="https://github.com/jeedijoshua/assessly" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          </p>
+        </div>
+
+        <div class="flex-item case-study-card" data-category="web">
+          <img
+            src="project-jeediwebdev.svg"
+            alt="Wireframe preview of JeediWebDev INDEX1140 portfolio deployed on Vercel"
+            width="600"
+            height="340"
+          >
+          <h5>Personal Web Development &amp; UI/UX Showcase</h5>
+          <h2>2. JeediWebDev (INDEX1140)</h2>
+          <p><b>Problem &amp; Goal:</b> Build a fast, accessible personal web showcase under register number <b>URK25CS1140</b> to present front-end experiments.</p>
+          <p><b>UI/UX Approach:</b> Focused on responsive CSS layouts, interactive front-end components, and clean visual hierarchy deployed live on Vercel.</p>
+          <ul>
+            <li>Responsive navigation and multi-section layout experiments</li>
+            <li>Lightweight interactive JavaScript components</li>
+            <li>Deployed on Vercel for fast static page loading</li>
+          </ul>
+          <p>
+            <strong>Links:</strong>
+            <a href="https://jeediwebdev.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo (Vercel)</a> |
+            <a href="https://github.com/jeedijoshua/INDEX1140" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+          </p>
+        </div>
+
+        <!-- Project 3: Zion Prayer Tower Anantapur Church Website -->
+        <div class="flex-item case-study-card" data-category="community web">
+          <img
+            src="project-zion.svg"
+            alt="Zion Prayer Tower Anantapur church website preview showing Welcome banner, Sunday Worship timings, Friday Fasting Prayer, and Prayer Request card"
+            width="600"
+            height="360"
+          >
+          <h5>Church Website UI/UX</h5>
+          <h2>3. Zion Prayer Tower Anantapur</h2>
+          <p><b>Problem &amp; Goal:</b> Create a warm, welcoming church website for Zion Prayer Tower, Anantapur so congregation members and visitors can easily find service timings and updates.</p>
+          <p><b>UI/UX Approach:</b> Built a clean, readable layout featuring Sunday worship and prayer meeting schedules, church announcements, sermon/event updates, and an online prayer request form.</p>
+          <ul>
+            <li>Sunday worship (9:30 AM &amp; 6:00 PM) and Friday fasting prayer (10:30 AM) schedules</li>
+            <li>Church announcements and upcoming sermon/event updates</li>
+            <li>Online prayer request form for congregation members and visitors</li>
+          </ul>
+          <p>
+            <strong>Links:</strong>
+            <a href="https://zionprayertoweratp.vercel.app/#home" target="_blank" rel="noopener noreferrer">Live Website (Vercel)</a>
+          </p>
+        </div>
+
+        <div class="flex-item case-study-card" data-category="community web">
+          <img
+            src="project-incuxai.svg"
+            alt="Wireframe preview of IncuXai Academy landing page redesign and HireFlow UI"
+            width="600"
+            height="340"
+          >
+          <h5>Landing Page Redesign &amp; Workflow UX (Internship)</h5>
+          <h2>4. IncuXai Academy &amp; HireFlow UI</h2>
+          <p><b>Problem &amp; Goal:</b> Replace <del>dense text walls</del> on the academy landing page with clear course discovery, and organize recruitment stages for HireFlow.</p>
+          <p><b>UI/UX Approach:</b> Improved visual hierarchy for IncuXai Academy and structured Kanban-style recruitment wireframes for HireFlow.</p>
+          <ul>
+            <li>Scannable course cards and clearer enrollment call-to-action</li>
+            <li>Structured applicant stages (Applied, Interview, Selected)</li>
+            <li>Consistent spacing and typography across desktop &amp; mobile</li>
+          </ul>
+          <p>
+            <strong>Links:</strong>
+            <a href="https://incuxaicademy.incuxai.com" target="_blank" rel="noopener noreferrer">IncuXai Academy Site</a> |
+            <a href="https://github.com/jeedijoshua/incuxhireflow" target="_blank" rel="noopener noreferrer">GitHub (HireFlow)</a>
+          </p>
+        </div>
+
+        <div class="flex-item case-study-card" data-category="edtech">
+          <img
+            src="project-classtrack.svg"
+            alt="Wireframe preview of ClassTrack student attendance management system and UML flow"
+            width="600"
+            height="340"
+          >
+          <h5>Academic System UX &amp; UML Flow (Mini-Project)</h5>
+          <h2>5. ClassTrack Attendance System</h2>
+          <p><b>Problem &amp; Goal:</b> Design a clear student attendance tracking interface for academic labs with transparent status reporting.</p>
+          <p><b>UI/UX Approach:</b> Paired student and faculty attendance screens with structured UML diagrams in Draw.io to map every check-in state.</p>
+          <ul>
+            <li>Step-by-step UML flow (Login &rarr; Mark Present &rarr; Faculty Report)</li>
+            <li>Simple status tables for quick attendance percentage checks</li>
+            <li>Clean form and dashboard wireframes</li>
+          </ul>
+          <p>
+            <strong>Links:</strong>
+            <a href="https://classtrack-brown.vercel.app" target="_blank" rel="noopener noreferrer">Live Website (Vercel)</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="metrics-table-section" class="section" style="border-bottom: 0;">
+      <h2>Project Comparison Table</h2>
+      <p>Summary of all five projects, their category, main UI/UX focus, and repository or live links.</p>
+
+      <div class="table-wrapper">
+        <table class="data-table" cellpadding="12" cellspacing="0">
+          <caption>Portfolio Projects, UI/UX Focus &amp; Links</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project Name</th>
+              <th scope="col">Category</th>
+              <th scope="col">Key UI/UX Focus</th>
+              <th scope="col">GitHub / Live Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Assessly</th>
+              <td>EdTech / Student Evaluation UI</td>
+              <td>Distraction-free test interface, question nav &amp; result summaries</td>
+              <td><a href="https://github.com/jeedijoshua/assessly" target="_blank" rel="noopener noreferrer">github.com/jeedijoshua/assessly</a></td>
+            </tr>
+            <tr>
+              <th scope="row">JeediWebDev (INDEX1140)</th>
+              <td>Personal Web &amp; UI Showcase</td>
+              <td>Responsive layouts, interactive JS &amp; visual hierarchy (URK25CS1140)</td>
+              <td>
+                <a href="https://jeediwebdev.vercel.app" target="_blank" rel="noopener noreferrer">jeediwebdev.vercel.app</a><br>
+                <a href="https://github.com/jeedijoshua/INDEX1140" target="_blank" rel="noopener noreferrer">github.com/jeedijoshua/INDEX1140</a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Zion Prayer Tower Anantapur</th>
+              <td>Community Website UI/UX</td>
+              <td>Mobile/desktop readability for service timings, events &amp; prayer info</td>
+              <td><a href="https://zionprayertoweratp.vercel.app/#home" target="_blank" rel="noopener noreferrer">zionprayertoweratp.vercel.app</a></td>
+            </tr>
+            <tr>
+              <th scope="row">IncuXai Academy &amp; HireFlow</th>
+              <td>Internship UI/UX Work</td>
+              <td>Landing page hierarchy, course discovery &amp; recruitment wireframes</td>
+              <td>
+                <a href="https://incuxaicademy.incuxai.com" target="_blank" rel="noopener noreferrer">incuxaicademy.incuxai.com</a><br>
+                <a href="https://github.com/jeedijoshua/incuxhireflow" target="_blank" rel="noopener noreferrer">github.com/jeedijoshua/incuxhireflow</a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">ClassTrack</th>
+              <td>Academic Mini-Project</td>
+              <td>Attendance tracking screens, UML flowcharts &amp; status tables</td>
+              <td><a href="https://classtrack-brown.vercel.app" target="_blank" rel="noopener noreferrer">classtrack-brown.vercel.app</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Jeedi Joshua Chris Vimal</strong> &bull; <small>Reg No: URK25CS1140</small>
+      </div>
+      <div>
+        <a href="contact.html">Go to Contact Page &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

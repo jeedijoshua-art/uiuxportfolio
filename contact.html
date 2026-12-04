@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact and feedback form for Jeedi Joshua Chris Vimal (URK25CS1140), 2nd Year B.Tech CSE student.">
+  <title>Contact &amp; Feedback | Jeedi Joshua Chris Vimal</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "dark");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">JJ</span>
+        <div class="brand-meta">
+          <span>Jeedi Joshua Chris Vimal</span>
+          <small>Reg No: URK25CS1140</small>
+        </div>
+      </a>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary Navigation">
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          Menu
+        </button>
+
+        <ul id="primary-nav-list" class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">☀ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="section" style="border-bottom: 0;">
+      <h1>Contact &amp; Portfolio Feedback</h1>
+      <p>
+        If you would like to share feedback on my projects or collaborate on a <mark>college hackathon or web design task</mark>, please fill out the form below.
+      </p>
+
+      <div class="contact-layout">
+        <div class="contact-form-col section-alt">
+          <h2 id="inquiry-form-title">Send a Message</h2>
+          <form id="inquiry-form" action="#" method="POST" aria-labelledby="inquiry-form-title" novalidate>
+            <div class="form-group">
+              <label for="visitor-name">Your Name *</label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="visitor_name"
+                class="form-control"
+                placeholder="e.g., Aarav Sharma"
+                autocomplete="name"
+                minlength="2"
+                required
+                aria-describedby="visitor-name-error"
+              >
+              <span id="visitor-name-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="visitor-email">Email Address *</label>
+              <input
+                type="email"
+                id="visitor-email"
+                name="visitor_email"
+                class="form-control"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+                aria-describedby="visitor-email-error"
+              >
+              <span id="visitor-email-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="project-category">Topic / Feedback Category *</label>
+              <select
+                id="project-category"
+                name="project_category"
+                class="form-control"
+                required
+                aria-describedby="project-category-error"
+              >
+                <option value="">-- Select a topic --</option>
+                <option value="Portfolio Feedback">Portfolio Feedback</option>
+                <option value="Hackathon / Team Collaboration">Hackathon / Team Collaboration</option>
+                <option value="UI/UX Wireframe Help">UI/UX Wireframe Help</option>
+                <option value="Internship Opportunity">Internship Opportunity</option>
+              </select>
+              <span id="project-category-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="project-brief">Message or Feedback *</label>
+              <textarea
+                id="project-brief"
+                name="project_brief"
+                class="form-control"
+                placeholder="Write your message or feedback here..."
+                minlength="10"
+                required
+                aria-describedby="project-brief-error"
+              ></textarea>
+              <span id="project-brief-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Preview &amp; Submit</button>
+          </form>
+
+          <div id="submission-preview" class="preview-box" role="status" aria-live="polite" hidden>
+            <h3>Submitted Message Preview</h3>
+            <p><small>Your form details were validated locally:</small></p>
+            <div id="preview-content"></div>
+          </div>
+        </div>
+
+        <div class="contact-table-col">
+          <h2>Student Availability &amp; Skills</h2>
+          <p>My current semester availability for team projects, UI design help, and internships.</p>
+
+          <div class="table-wrapper">
+            <table class="data-table" cellpadding="12" cellspacing="0">
+              <caption>Availability &amp; Collaboration Schedule</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Activity</th>
+                  <th scope="col">Focus Area</th>
+                  <th scope="col">Timeframe</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">UI/UX Wireframing</th>
+                  <td>Figma mockups &amp; user flows</td>
+                  <td>Weekends</td>
+                  <td><strong>Available</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Front-End Pages</th>
+                  <td>HTML5, CSS3 &amp; Vanilla JS</td>
+                  <td>1&ndash;2 Weeks</td>
+                  <td><strong>Available</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Summer Internship</th>
+                  <td>UI/UX or Front-End Intern</td>
+                  <td>Semester Break</td>
+                  <td><em>Open to Apply</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <hr>
+          <h4>Student Details</h4>
+          <p>
+            <small>
+              Name: <strong>Jeedi Joshua Chris Vimal</strong><br>
+              Reg No: <b>URK25CS1140</b><br>
+              Course: 2nd Year B.Tech CSE, Karunya University, Coimbatore
+            </small>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Jeedi Joshua Chris Vimal</strong> &bull; <small>Reg No: URK25CS1140</small>
+      </div>
+      <div>
+        <a href="index.html">&larr; Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#F3F4F6"/>
+  <rect x="24" y="24" width="552" height="292" rx="4" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+  <rect x="24" y="24" width="552" height="36" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="42" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827">jeediwebdev.vercel.app (INDEX1140)</text>
+  <rect x="44" y="78" width="512" height="72" rx="4" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="64" y="108" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#1E40AF">JeediWebDev — UI/UX &amp; Front-End Showcase</text>
+  <text x="64" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#4B5563">Responsive Layouts • Reg No: URK25CS1140</text>
+  <rect x="44" y="170" width="160" height="122" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <rect x="220" y="170" width="160" height="122" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <rect x="396" y="170" width="160" height="122" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="124" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827">Grid &amp; Flexbox</text>
+  <text x="300" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111827">JS Components</text>
+  <text x="476" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1E40AF">Vercel Deploy</text>
+</svg>
